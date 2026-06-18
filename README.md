@@ -1,4 +1,4 @@
-#Análise dos acidentes nas vias brasileiras em 2025
+## Análise dos acidentes nas vias brasileiras em 2025
 
 Este repositório contém uma análise estatística e visual dos dados de acidentes de trânsito registrados pela Polícia Rodoviária Federal (PRF) durante o ano de 2025. O objetivo do projeto é identificar padrões, causas principais e as regiões mais afetadas por fatalidades nas rodovias do país.
 
