@@ -37,9 +37,3 @@ Para garantir a precisão dos gráficos, o arquivo bruto `datatran2025.csv` pass
 
 ---
 
-## Como Executar o Projeto
-
-### Pré-requisitos
-Certifique-se de ter o Python instalado junto com as seguintes dependências:
-```bash
-pip install pandas matplotlib seaborn
